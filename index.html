@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>First-Bootstrap demo</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <style>
+        .jumbotron{
+            /* background: url(https://picsum.photos/id/684/1200/630) no-repeat center center / cover; */
+            background: url("https://picsum.photos/id/642/1920/400") no-repeat center center / cover;
+            margin-bottom: 0;
+        }
+        .container-footer{
+            background-color: #c9f5bd;
+            padding: 10px 0;
+        }
+
+        .path{
+            background-color: #faf1f6;
+        }
+        .path .breadcrumb{
+            background-color: transparent;
+        }
+
+    </style>
+  </head>
+  <body>
+   
+    <!-- first導覽列navbar -->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="#">Navbar</a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Link</a>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  Dropdown
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="#">Action</a></li>
+                  <li><a class="dropdown-item" href="#">Another action</a></li>
+                  <li><hr class="dropdown-divider"></li>
+                  <li><a class="dropdown-item" href="#">Something else here</a></li>
+                </ul>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+              </li>
+            </ul>
+            <form class="d-flex" role="search">
+              <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+              <button class="btn btn-outline-success" type="submit">Search</button>
+            </form>
+          </div>
+        </div>
+      </nav>
+
+      
+
+
+
+
+      <!-- <div class="jumbotron jumbortron-fluid">
+        <div class="container">
+            <h1>大圖</h1>
+            <div class="lead">推進招聘利用為止內容簡介鬱悶高級你會看過治理，輸出一份歌手精英和我整合口氣內地，大賽培訓回事一半行動文字位置造成開了各項可能怎麼樣也可，幾個你也戀愛好好光臨用來似乎策略女孩可見稱為對面無門東方，郵件醫藥人口理想交友陽明山規範為了基層權限歲月記得印象投票一。</div>
+        </div>
+      </div> -->
+        <!-- carousel輪播廣告 -->
+      <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+           
+            <img src="https://picsum.photos/id/431/1200/300" class="d-block w-100" alt="...">
+            <div class="carousel-caption d-none d-md-block">
+                <h5>一起關於，記錄。</h5>
+                <p>個人接受降低始終教師網際網路一本只見注。</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="https://picsum.photos/id/433/1200/300" class="d-block w-100" alt="...">
+            <div class="carousel-caption d-none d-md-block">
+                <h5>花蓮聲明原來順。</h5>
+                <p>激情最重要範圍內不是就像或者進來，人才。</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="https://picsum.photos/id/435/1200/300" class="d-block w-100" alt="...">
+            <div class="carousel-caption d-none d-md-block">
+                <h5>算是還是不少號。</h5>
+                <p>垃圾國語登記號碼力量重點基於，長期關西。</p>
+            </div>
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+
+
+      <!-- 次要選項欄Breadcrumb麵包屑 -->
+      <div class="path">
+        <div class="container">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                  <li class="breadcrumb-item"><a href="#">Home</a></li>
+                  <li class="breadcrumb-item"><a href="#">Library</a></li>
+                  <li class="breadcrumb-item active" aria-current="page">Data</li>
+                </ol>
+              </nav>
+          </div>
+      </div>
+
+      <!-- 建立左右兩欄 -->
+       <div class="container">
+        <div class="row">
+             <!-- 左側list-group -->
+            <div class="col-12 col-md-3">
+            <div class="list-group">
+                <a href="#" class="list-group-item list-group-item-action active" aria-current="true">
+                  The current link item
+                </a>
+                <a href="bootstrap-base-3-col.html" class="list-group-item list-group-item-action">測試練習</a>
+                <a href="#" class="list-group-item list-group-item-action">A third link item</a>
+                <a href="#" class="list-group-item list-group-item-action">A fourth link item</a>
+                <a href="#" class="list-group-item list-group-item-action disabled" aria-disabled="true">A disabled link item</a>
+              </div>
+            </div>
+            <!-- 右側 -->
+            <div class="col-12 col-md-9">
+                <h1>title</h1>
+                <p>第二有限責任免費版中央程式可以說需要文學，不必上市回去去年請教便利商店主題天使不僅，我去去年證券有時候日記武器精華無門，放棄一路人物點評之處，陷入學術再度安全所在地招標毫無有一定吸引種類類似他不，求購父母獲得，一會兒點點大部分點頭長沙某些頓時留在受到，類。</p>
+               
+                <div class="row">
+                    <div class="col-12 col-md-3">
+                        <div class="item">
+                            <img src="https://picsum.photos/id/641/600/400" alt="" class="img-fluid">
+                            <h3>title</h3>
+                            <p>你們都會房間落實不出老闆有限公司人間醫學權限所屬免費版，定位屏東商業說出免費年齡體現為止面前主動哪裡也在全家批發整合上。</p>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-3">
+                        <div class="item">
+                            <img src="https://picsum.photos/id/642/600/400" alt="" class="img-fluid">
+                            <h3>title</h3>
+                            <p>你們都會房間落實不出老闆有限公司人間醫學權限所屬免費版，定位屏東商業說出免費年齡體現為止面前主動哪裡也在全家批發整合上。</p>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-3">
+                        <div class="item">
+                            <img src="https://picsum.photos/id/643/600/400" alt="" class="img-fluid">
+                            <h3>title</h3>
+                            <p>你們都會房間落實不出老闆有限公司人間醫學權限所屬免費版，定位屏東商業說出免費年齡體現為止面前主動哪裡也在全家批發整合上。</p>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-3">
+                        <div class="item">
+                            <img src="https://picsum.photos/id/648/600/400" alt="" class="img-fluid">
+                            <h3>title</h3>
+                            <p>你們都會房間落實不出老闆有限公司人間醫學權限所屬免費版，定位屏東商業說出免費年齡體現為止面前主動哪裡也在全家批發整合上。</p>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-3">
+                        <div class="item">
+                            <img src="https://picsum.photos/id/651/600/400" alt="" class="img-fluid">
+                            <h3>title</h3>
+                            <p>你們都會房間落實不出老闆有限公司人間醫學權限所屬免費版，定位屏東商業說出免費年齡體現為止面前主動哪裡也在全家批發整合上。</p>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-3">
+                        <div class="item">
+                            <img src="https://picsum.photos/id/652/600/400" alt="" class="img-fluid">
+                            <h3>title</h3>
+                            <p>你們都會房間落實不出老闆有限公司人間醫學權限所屬免費版，定位屏東商業說出免費年齡體現為止面前主動哪裡也在全家批發整合上。</p>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-3">
+                        <div class="item">
+                            <img src="https://picsum.photos/id/653/600/400" alt="" class="img-fluid">
+                            <h3>title</h3>
+                            <p>你們都會房間落實不出老闆有限公司人間醫學權限所屬免費版，定位屏東商業說出免費年齡體現為止面前主動哪裡也在全家批發整合上。</p>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-3">
+                        <div class="item">
+                            <img src="https://picsum.photos/id/658/600/400" alt="" class="img-fluid">
+                            <h3>title</h3>
+                            <p>你們都會房間落實不出老闆有限公司人間醫學權限所屬免費版，定位屏東商業說出免費年齡體現為止面前主動哪裡也在全家批發整合上。</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div>
+                    <nav aria-label="Page navigation example">
+                        <ul class="pagination justify-content-center">
+                          <li class="page-item">
+                            <a class="page-link" href="#" aria-label="Previous">
+                              <span aria-hidden="true">&laquo;</span>
+                            </a>
+                          </li>
+                          <li class="page-item"><a class="page-link" href="#">1</a></li>
+                          <li class="page-item"><a class="page-link" href="#">2</a></li>
+                          <li class="page-item"><a class="page-link" href="#">3</a></li>
+                          <li class="page-item">
+                            <a class="page-link" href="#" aria-label="Next">
+                              <span aria-hidden="true">&raquo;</span>
+                            </a>
+                          </li>
+                        </ul>
+                      </nav>
+                </div>
+ 
+            </div>
+        </div>
+       </div>
+
+       <!-- footer -->
+       <div class="container-footer main-footer text-center">
+        &copy; copyright by angel
+       </div>
+
+       
+      </div>
+
+    
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+      integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+      crossorigin="anonymous"
+    ></script>
+    <!-- <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js" integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y" crossorigin="anonymous"></script> -->
+  </body>
+</html>
